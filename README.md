@@ -1,16 +1,60 @@
-# 💕 CC 浪漫服务器 - 外网访问指南
+# 💕 CC - 浪漫网页
 
-## 🚀 快速启动
+一个展示 "CC I love you." 的浪漫 Flask 网页应用，带有精美的动画效果。
 
-### 1. 安装依赖
+## ✨ 特性
+
+- 💕 浪漫的紫粉色渐变背景
+- 💖 飘浮的心形和闪烁的星星动画
+- 🌹 优雅的脉冲光晕效果
+- 🚀 支持 Docker 和 Railway 部署
+
+## 🚀 快速开始
+
+### 本地运行
+
+1. **克隆仓库**
 ```bash
-pip install flask
+git clone https://github.com/jzcgoforit/cc.git
+cd cc
 ```
 
-### 2. 启动服务器
+2. **安装依赖**
+```bash
+pip install -r requirements.txt
+```
+
+3. **启动服务器**
 ```bash
 python app.py
 ```
+
+4. **访问**
+```
+http://localhost:8809
+```
+
+---
+
+## 🚀 Railway 部署（推荐）
+
+### 一键部署到 Railway
+
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template?template=https://github.com/jzcgoforit/cc)
+
+### 手动部署到 Railway
+
+1. **Fork 本仓库** 到你的 GitHub 账号
+
+2. **访问 [Railway](https://railway.app/)** 并登录
+
+3. **点击 New Project** → **Deploy from GitHub repo**
+
+4. **选择你 fork 的仓库**
+
+5. **Railway 会自动检测并部署**
+
+6. **部署完成后获得公网 URL**
 
 ---
 
